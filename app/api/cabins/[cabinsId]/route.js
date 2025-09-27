@@ -1,4 +1,6 @@
-export async function GET(req, res) {
+export async function GET(request, {params}) {
+    console.log(request);
+    console.log(params);
     return Response.json({test: "Test"})
 }
 
